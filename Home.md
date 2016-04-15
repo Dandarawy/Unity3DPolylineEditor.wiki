@@ -10,9 +10,8 @@
 _**Download the unity package from unity [Asset Store](https://www.assetstore.unity3d.com/#!/content/60300)**_  
 
 ### How to Use:
-* Add the Polyline script to any game object.
-* Open the "Nodes" list and set the size to 2.
-* Begin dragging your nodes in the scene view to the desired position (you may need to switch to the 2D tool instead of the default move tool to be able to drag the nodes).
+* Add the Polyline script to any game object, the polyline will initialized by two points ([-3,0,0] and [3,0,0]).
+*Begin dragging your nodes in the scene view to the desired position (you may need to switch to the 2D tool instead of the default move tool to be able to drag the nodes).
 * To add a new node press and hold on Shift key then move the mouse to desired location, the editor will show you the two nodes that your new node will inserted between them, click the mouse left button to add the node.
 * To delete node press and hold the Ctrl key and move the mouse to the node that you want to delete, then click the left mouse button.
 * Getting the edit nodes by code is very easy, you need to get the `Polyline` component of the object and it contains a public `List<Vector3>` called `Node` that contains your nodes (check the Example1_Path).
